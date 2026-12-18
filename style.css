@@ -69,3 +69,6 @@ footer{background:var(--ink);color:white}.bottom{padding:44px 0;font-weight:400}
 @media(max-width:700px){.year,#projects .entry{grid-template-columns:1fr;gap:10px}.card img{max-height:240px}.topic{padding:26px 0}.year a{font-size:15px}}
 @media print{.year article{break-inside:avoid}}
 .links a,#links a{text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:4px}.links a:hover,#links a:hover{text-decoration-color:#111}
+
+#links .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){#links .grid{grid-template-columns:1fr}}
